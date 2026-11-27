@@ -685,6 +685,22 @@
   }
   .proof-row a:hover { box-shadow: 0 0 22px rgba(225,6,0,.45); }
   .strip-box > .proof-close { margin: 14px 0 0; color: var(--muted); }
+  section.video-strip { padding: 22px 0 0; }
+  .video-frame { margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #000; }
+  .video-frame video { display: block; width: 100%; height: auto; background: #000; }
+  .video-note { margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+  .clip-row { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: 28px; align-items: center; }
+  .clip-row .video-frame { margin-top: 0; aspect-ratio: 9 / 16; }
+  .clip-row .video-frame video { height: 100%; object-fit: cover; }
+  .clip-copy h2, .clip-copy h3 { margin: 0 0 8px; font-family: Rajdhani, "Segoe UI", sans-serif; font-size: clamp(26px, 3vw, 34px); letter-spacing: -.02em; line-height: 1.1; }
+  .clip-copy p { margin: 0; color: var(--muted); max-width: 56ch; }
+  .clip-copy .video-note { margin-top: 12px; }
+  .services-clip { margin-top: 16px; }
+  .strip-box > .eyebrow, .clip-copy .eyebrow { color: var(--red-hot); margin: 0 0 10px; max-width: none; }
+  @media (max-width: 640px) {
+    .clip-row { grid-template-columns: 1fr; gap: 16px; }
+    .clip-row .video-frame { width: 100%; max-width: 320px; margin: 0 auto; }
+  }
   .claim-list .num { flex-shrink: 0; }
   .process-pair { display: grid; grid-template-columns: 1.15fr .85fr; gap: 16px; align-items: start; }
   .claim-card {
@@ -878,6 +894,21 @@
       <p class="hero-italic"><em>The decision is happening either way. Go in with the sources already stress-tested.</em></p>
     </header>
 
+    <section class="video-strip" id="how-it-works" aria-labelledby="video-title">
+      <div class="strip-box">
+        <p class="eyebrow">Watch</p>
+        <h2 id="video-title">See how it works</h2>
+        <p>One question in, a fixed-scope, source-linked brief out. The whole process in under 90 seconds.</p>
+        <div class="video-frame">
+          <video controls playsinline preload="none" width="1280" height="720" poster="media/explainer-poster.jpg" aria-label="Project Crew AI explainer video: how an intelligence brief is made">
+            <source src="media/explainer.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="media/explainer.mp4">Download the explainer (MP4)</a>.
+          </video>
+        </div>
+        <p class="video-note">1:24 · Captions are built into the video.</p>
+      </div>
+    </section>
+
     <section class="choice-strip" aria-labelledby="which-title">
       <div class="strip-box">
         <h2 id="which-title">Not sure which one you need?</h2>
@@ -918,6 +949,23 @@
         <article class="topic reveal"><b>AI SDR / sales agent tools</b></article>
         <article class="topic reveal"><b>Observability &amp; agent ops</b></article>
         <article class="topic reveal"><b>Enterprise agent shortlists</b></article>
+      </div>
+    </section>
+
+    <section class="video-strip" id="build-or-buy" aria-labelledby="clip-a-title">
+      <div class="strip-box clip-row">
+        <div class="video-frame">
+          <video controls playsinline preload="none" width="720" height="1280" poster="media/build-or-buy-poster.jpg" aria-label="Video: voice agents and the build-or-buy decision">
+            <source src="media/build-or-buy.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="media/build-or-buy.mp4">Download the video (MP4)</a>.
+          </video>
+        </div>
+        <div class="clip-copy">
+          <p class="eyebrow">Build or buy?</p>
+          <h2 id="clip-a-title">Voice agents, and the build-or-buy call</h2>
+          <p>What actually makes a voice agent work, and when to build instead of buy. It's the kind of decision a brief is made for.</p>
+          <p class="video-note">1:03 · Captioned.</p>
+        </div>
       </div>
     </section>
 
@@ -1080,6 +1128,20 @@
           <a class="btn btn-primary" href="mailto:aicellreport@projectcrewai.io?subject=AI%20integration%20quote">Request a free consult</a>
           <a class="score-link" href="scorecards/ai.html">Not sure which workflow to start with? Take the 2-minute AI readiness scorecard first.</a>
         </article>
+      </div>
+      <div class="strip-box clip-row services-clip" id="website-video">
+        <div class="video-frame">
+          <video controls playsinline preload="none" width="720" height="1280" poster="media/website-design-poster.jpg" aria-label="Video: what a small business website should do">
+            <source src="media/website-design.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="media/website-design.mp4">Download the video (MP4)</a>.
+          </video>
+        </div>
+        <div class="clip-copy">
+          <p class="eyebrow">Website design</p>
+          <h3>Can I trust this business?</h3>
+          <p>A website should answer that one question fast. Here's what our starter sites are built to do.</p>
+          <p class="video-note">0:57 · Captioned.</p>
+        </div>
       </div>
       <p class="service-note">Briefs are fixed-scope and priced on this page. Website design and AI integrations are custom-quoted after a free consult — no online checkout for these.</p>
     </section>
