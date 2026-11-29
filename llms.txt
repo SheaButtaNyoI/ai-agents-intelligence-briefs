@@ -1,0 +1,17 @@
+# Project Crew AI
+
+> Decision-ready, source-linked intelligence briefs on AI agents: frameworks, platforms, and tools. One question in, a fixed-scope 5–8 page PDF out, delivered within 48 hours after payment is confirmed.
+
+Pricing: $197 launch · First five briefs or through Friday, Dec 4, 2026, whichever comes first, then $297. One-time purchase.
+Also available: custom website design and custom AI integrations (custom quote after a free consult).
+Contact: aicellreport@projectcrewai.io · (256) 229-4068
+
+## Pages
+- [Home](https://projectcrewai.io/): what a brief contains, how it is made, samples, pricing, FAQ
+- [Research brief scorecard](https://projectcrewai.io/scorecards/brief.html)
+- [Website scorecard](https://projectcrewai.io/scorecards/website.html)
+- [AI integration scorecard](https://projectcrewai.io/scorecards/ai.html)
+
+## Samples
+- [Multi-Agent Frameworks sample brief (PDF, 5 pages, 13 sources)](https://projectcrewai.io/AI_Agents_Intelligence_Brief_Sample.pdf)
+- [AI and 2027 sample brief (PDF, 7 pages, 26 sources)](https://projectcrewai.io/ai-and-2027.pdf)
