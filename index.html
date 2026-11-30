@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>(function(l){if(/(^|\.)github\.io$/i.test(l.hostname)){var p=l.pathname.replace(/^\/ai-agents-intelligence-briefs(?=\/|$)/i,"");l.replace("https://projectcrewai.io"+(p||"/")+l.search+l.hash);}})(location);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Project Crew AI — AI Agent Intelligence Briefs, Web Design &amp; AI Integrations</title>
+<title>Project Crew AI — AI Agent Intelligence Briefs, Web Design & AI Integrations</title>
 <meta name="description" content="Source-linked 5–8 page PDF briefs on AI agent frameworks, platforms and tools, delivered within 48 hours after payment is confirmed. Also custom web design and AI integrations.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://projectcrewai.io/">
@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#000000">
 <meta property="og:site_name" content="Project Crew AI">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Project Crew AI — AI Agent Intelligence Briefs, Web Design &amp; AI Integrations">
+<meta property="og:title" content="Project Crew AI — AI Agent Intelligence Briefs, Web Design & AI Integrations">
 <meta property="og:description" content="Source-linked 5–8 page PDF briefs on AI agent frameworks, platforms and tools, delivered within 48 hours after payment is confirmed. Also custom web design and AI integrations.">
 <meta property="og:image" content="https://projectcrewai.io/logo.jpg">
 <meta property="og:image:width" content="1500">
@@ -21,7 +21,7 @@
 <meta property="og:url" content="https://projectcrewai.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Project Crew AI — AI Agent Intelligence Briefs, Web Design &amp; AI Integrations">
+<meta name="twitter:title" content="Project Crew AI — AI Agent Intelligence Briefs, Web Design & AI Integrations">
 <meta name="twitter:description" content="Source-linked 5–8 page PDF briefs on AI agent frameworks, platforms and tools, delivered within 48 hours after payment is confirmed. Also custom web design and AI integrations.">
 <meta name="twitter:image" content="https://projectcrewai.io/logo.jpg">
 <meta name="twitter:image:alt" content="Project Crew AI logo">
@@ -69,6 +69,17 @@
    "areaServed": "Worldwide",
    "url": "https://projectcrewai.io/#request",
    "offers": [
+    {
+     "@type": "Offer",
+     "name": "Cyber Monday price",
+     "price": "100",
+     "priceCurrency": "USD",
+     "priceValidUntil": "2026-12-01",
+     "validThrough": "2026-12-01T18:00:00-06:00",
+     "availability": "https://schema.org/LimitedAvailability",
+     "description": "Cyber Monday: one Intelligence Brief for $100, ends Tuesday, Dec 1, 2026, 6 PM CT.",
+     "url": "https://projectcrewai.io/#cyber-monday"
+    },
     {
      "@type": "Offer",
      "name": "Launch price",
@@ -796,6 +807,12 @@
   .service-card > .turnaround { margin: 16px 0 0; color: var(--muted); }
   .score-link { display: inline-block; margin-top: 12px; color: var(--red-hot); font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; font-size: 16px; }
   .score-link:hover { color: #fff; }
+  .cm-promo { margin: 22px 0; padding: 18px 20px; border: 1px solid var(--red); border-radius: 14px; background: rgba(225,6,0,.12); box-shadow: 0 0 28px rgba(225,6,0,.25); max-width: 68ch; }
+  .cm-promo-title { margin: 0 0 6px; font-size: 20px; font-weight: 700; color: #fff; }
+  .cm-promo-sub { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+  .cm-countdown { font-variant-numeric: tabular-nums; color: #fff; font-weight: 700; }
+  .cm-promo .btn { margin-top: 2px; }
+  .cm-ended .cm-only { display: none !important; }
   .hero-price { margin-top: 22px; color: #fff; font-size: 18px; max-width: 68ch; }
   .hero-price strong { color: #fff; text-shadow: 0 0 18px rgba(225,6,0,.55); }
   .hero-italic { margin: 18px 0 0; max-width: 62ch; color: var(--muted); }
@@ -1023,6 +1040,7 @@
     <a href="#faq">FAQ</a>
     <a href="#request">Request</a>
     <a href="#contact">Contact</a>
+    <a class="nav-buy cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Cyber Monday - $100</a>
     <a class="nav-buy" href="https://buy.stripe.com/4gM7sL9HC08NgNJgKU4Ja01" target="_blank" rel="noopener">Buy now - $197 launch price</a>
   </nav>
   <a class="btn btn-primary btn-nav" href="https://buy.stripe.com/4gM7sL9HC08NgNJgKU4Ja01" target="_blank" rel="noopener">Buy now - $197 launch price</a>
@@ -1035,6 +1053,11 @@
       <p class="lede">Know which frameworks, platforms, and tools actually hold up — with evidence, counterpoints, and clear next steps. Not another open-ended research project.</p>
       <p class="lede">A multi-agent investigative cell researches primary sources, stress-tests claims, and delivers a fixed-scope 5–8 page PDF within 48 hours after payment is confirmed. One question. Your choice.</p>
       <p class="hero-price"><strong>$197 launch</strong> · First five briefs or through Friday, Dec 4, 2026, whichever comes first, then $297. One-time purchase.</p>
+      <div class="cm-promo cm-only" id="cyber-monday" role="region" aria-label="Cyber Monday offer">
+        <p class="cm-promo-title">Cyber Monday: one Intelligence Brief for $100, ends Tue Dec 1, 6 PM CT</p>
+        <p class="cm-promo-sub">One source-linked 5–8 page PDF on the topic you pick, delivered within 48 hours after payment is confirmed. <span class="cm-countdown" id="cm-countdown" aria-live="polite"></span></p>
+        <a class="btn btn-primary" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Get the brief for $100</a>
+      </div>
       <div class="hero-actions">
         <a class="btn btn-primary" href="scorecards/brief.html">Are you ready for a brief? Take the 2-minute scorecard</a>
         <a class="btn btn-ghost" href="#samples">See a sample brief</a>
@@ -1093,10 +1116,10 @@
       </div>
       <div class="topic-grid">
         <article class="topic reveal"><b>Multi-agent framework comparison</b></article>
-        <article class="topic reveal"><b>Agent platform landscape &amp; pricing</b></article>
+        <article class="topic reveal"><b>Agent platform landscape & pricing</b></article>
         <article class="topic reveal"><b>Voice agent infrastructure</b></article>
         <article class="topic reveal"><b>AI SDR / sales agent tools</b></article>
-        <article class="topic reveal"><b>Observability &amp; agent ops</b></article>
+        <article class="topic reveal"><b>Observability & agent ops</b></article>
         <article class="topic reveal"><b>Enterprise agent shortlists</b></article>
       </div>
     </section>
@@ -1164,7 +1187,7 @@
             <div><b>Scope</b><small>Fixed price</small></div>
           </div>
         </div>
-        <p class="pipe-log" id="pipe-log" aria-live="polite">&gt; Send a clear topic or decision question in the AI agents space.</p>
+        <p class="pipe-log" id="pipe-log" aria-live="polite">> Send a clear topic or decision question in the AI agents space.</p>
         <p class="pipe-note">Plays the four steps. It does not place an order. Delivered within 48 hours after payment is confirmed. Delivery-clock details and service terms require confirmation before an order is accepted.</p>
       </div>
       <aside class="claim-card" aria-labelledby="claim-title">
@@ -1304,9 +1327,9 @@
           <p>Customers bring one question or topic of their choice. A multi-agent investigative cell researches primary sources, stress-tests claims, and synthesizes only what is decision-relevant. You receive a focused, source-linked 5–8 page PDF. Delivered within 48 hours after payment is confirmed.</p>
           <p>Produced by a multi-agent investigative cell. Fixed-scope. Source-linked. Challenge-tested. No vendor copy, no filler.</p>
           <div class="who-grid">
-            <article class="who"><h3>Founders &amp; product leads</h3><p>You're about to commit engineering time to a framework or platform and want the counterpoints before the sprint, not after.</p></article>
-            <article class="who"><h3>Consultants &amp; agencies</h3><p>A client asked a question you can't spend three days on. You need a source-linked answer you can stand behind.</p></article>
-            <article class="who"><h3>Investors &amp; operators</h3><p>A vendor deck makes big claims. You want to know which ones the public record actually supports.</p></article>
+            <article class="who"><h3>Founders & product leads</h3><p>You're about to commit engineering time to a framework or platform and want the counterpoints before the sprint, not after.</p></article>
+            <article class="who"><h3>Consultants & agencies</h3><p>A client asked a question you can't spend three days on. You need a source-linked answer you can stand behind.</p></article>
+            <article class="who"><h3>Investors & operators</h3><p>A vendor deck makes big claims. You want to know which ones the public record actually supports.</p></article>
             <article class="who"><h3>Enterprise teams</h3><p>You need a shortlist that survives the first skeptical question in the room.</p></article>
           </div>
         </div>
@@ -1618,5 +1641,6 @@
 })();
 </script>
 <script>if(/(^|\.)projectcrewai\.io$/.test(location.hostname)){var gc=document.createElement("script");gc.async=true;gc.src="//gc.zgo.at/count.js";gc.setAttribute("data-goatcounter","https://projectcrewai.goatcounter.com/count");document.body.appendChild(gc);}</script>
+<script>(function(){var end=Date.parse("2026-12-01T18:00:00-06:00"),d=document.documentElement,c=document.getElementById("cm-countdown"),t;function tick(){var ms=end-Date.now();if(ms<=0){d.classList.add("cm-ended");var b=document.getElementById("cyber-monday");if(b)b.remove();document.querySelectorAll(".cm-only").forEach(function(e){e.remove();});clearInterval(t);return;}var h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),s=Math.floor(ms%60000/1000);if(c)c.textContent="Ends in "+h+"h "+(m<10?"0":"")+m+"m "+(s<10?"0":"")+s+"s.";}tick();t=setInterval(tick,1000);})();</script>
 </body>
 </html>
