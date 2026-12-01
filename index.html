@@ -813,6 +813,35 @@
   .cm-countdown { font-variant-numeric: tabular-nums; color: #fff; font-weight: 700; }
   .cm-promo .btn { margin-top: 2px; }
   .cm-ended .cm-only { display: none !important; }
+  .cm-after { display: none !important; }
+  .cm-ended .cm-after { display: inline-flex !important; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr); gap: 44px; align-items: center; }
+  .hero h1.hero-q { font-size: clamp(30px, 4.6vw, 54px); line-height: 1.08; max-width: 18ch; }
+  .hero-sub { margin: 18px 0 0; font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; font-size: clamp(21px, 2.4vw, 28px); line-height: 1.2; color: #fff; max-width: 34ch; }
+  .hero-who { font-size: 17px; margin-top: 14px; }
+  .hero .hero-actions { margin-top: 22px; }
+  .hero .cm-promo { margin: 22px 0 0; }
+  .hero .cm-promo-sub { margin-bottom: 0; }
+  .btn-soft { white-space: normal; text-align: center; }
+  .hero-links { margin: 6px 0 0; }
+  .hero-proof { margin: 0; }
+  .hero-proof-img { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 0 34px rgba(225,6,0,.28); background: #fff; transform: rotate(1.2deg); transition: transform .2s ease; }
+  .hero-proof-img:hover { transform: rotate(0deg) translateY(-3px); }
+  .hero-proof-img img { display: block; width: 100%; height: auto; }
+  .hero-proof figcaption { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .hero-proof-label { font-family: "Martian Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    .hero-proof { display: grid; grid-template-columns: 112px 1fr; gap: 16px; align-items: center; border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: rgba(255,255,255,.035); }
+    .hero-proof-img { transform: none; box-shadow: none; border-radius: 6px; }
+    .hero-proof figcaption { margin-top: 0; }
+  }
+  @media (max-width: 640px) {
+    .hero h1.hero-q { font-size: 30px; }
+    .hero-sub { font-size: 21px; }
+    .hero-who { font-size: 16px; }
+    .hero-proof-btn { width: 100%; }
+  }
   .hero-price { margin-top: 22px; color: #fff; font-size: 18px; max-width: 68ch; }
   .hero-price strong { color: #fff; text-shadow: 0 0 18px rgba(225,6,0,.55); }
   .hero-italic { margin: 18px 0 0; max-width: 62ch; color: var(--muted); }
@@ -1049,21 +1078,32 @@
 <main id="top">
   <div class="wrap">
     <header class="hero">
-      <h1>Decision-ready<br><em>briefs</em><span>on AI agents</span></h1>
-      <p class="lede">Know which frameworks, platforms, and tools actually hold up — with evidence, counterpoints, and clear next steps. Not another open-ended research project.</p>
-      <p class="lede">A multi-agent investigative cell researches primary sources, stress-tests claims, and delivers a fixed-scope 5–8 page PDF within 48 hours after payment is confirmed. One question. Your choice.</p>
-      <p class="hero-price"><strong>$197 launch</strong> · First five briefs or through Friday, Dec 4, 2026, whichever comes first, then $297. One-time purchase.</p>
-      <div class="cm-promo cm-only" id="cyber-monday" role="region" aria-label="Cyber Monday offer">
-        <p class="cm-promo-title">Cyber Monday: one Intelligence Brief for $100, ends Tue Dec 1, 6 PM CT</p>
-        <p class="cm-promo-sub">One source-linked 5–8 page PDF on the topic you pick, delivered within 48 hours after payment is confirmed. <span class="cm-countdown" id="cm-countdown" aria-live="polite"></span></p>
-        <a class="btn btn-primary" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Get the brief for $100</a>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-for">For diligence, strategy, IT &amp; consulting teams</p>
+          <h1 class="hero-q">Choosing an AI agent platform?</h1>
+          <p class="hero-sub">Get a source-linked answer in 48 hours — before you commit budget.</p>
+          <p class="lede hero-who">Built for VC and PE diligence analysts, corporate strategy and innovation teams, IT leaders writing buy-or-build memos, and consultants advising clients. Send one question; get a fixed-scope 5–8 page PDF with every claim linked to its source, within 48 hours after payment is confirmed.</p>
+          <div class="cm-promo cm-only" id="cyber-monday" role="region" aria-label="Cyber Monday offer">
+            <p class="cm-promo-title">Cyber Monday: one Intelligence Brief for $100, ends Tue Dec 1, 6 PM CT</p>
+            <p class="cm-promo-sub">One source-linked 5–8 page PDF on the topic you pick, delivered within 48 hours after payment is confirmed. <span class="cm-countdown" id="cm-countdown" aria-live="polite"></span></p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Buy now - $100 Cyber Monday</a>
+            <a class="btn btn-primary cm-after" href="https://buy.stripe.com/4gM7sL9HC08NgNJgKU4Ja01" target="_blank" rel="noopener">Buy now - $197 launch price</a>
+            <a class="btn btn-ghost btn-soft" href="#request">Send us your question — we'll tell you if we can answer it</a>
+          </div>
+          <p class="hero-price"><strong>$197 launch</strong> · First five briefs or through Friday, Dec 4, 2026, whichever comes first, then $297. One-time purchase.</p>
+          <p class="hero-links"><a class="text-link" href="scorecards/brief.html">Not sure you're ready? Take the 2-minute scorecard →</a></p>
+        </div>
+        <figure class="hero-proof">
+          <a class="hero-proof-img" href="AI_Agents_Intelligence_Brief_Sample.pdf" aria-label="Open the Multi-Agent Frameworks sample brief (PDF)"><img src="images/sample-brief-page1.svg" width="720" height="932" alt="Page 1 of the Multi-Agent Frameworks sample Intelligence Brief: direct answer, tagged claims and numbered source citations" decoding="async"></a>
+          <figcaption>
+            <span class="hero-proof-label">Real sample · Multi-Agent Frameworks · 5 pages · 13 sources</span>
+            <a class="btn btn-ghost hero-proof-btn" href="AI_Agents_Intelligence_Brief_Sample.pdf">Read a sample</a>
+          </figcaption>
+        </figure>
       </div>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="scorecards/brief.html">Are you ready for a brief? Take the 2-minute scorecard</a>
-        <a class="btn btn-ghost" href="#samples">See a sample brief</a>
-      </div>
-      <p><a class="text-link" href="mailto:aicellreport@projectcrewai.io?subject=Free%20scoping%20note%20request">Already know your question? Get a free scoping note →</a></p>
-      <p class="hero-italic"><em>The decision is happening either way. Go in with the sources already stress-tested.</em></p>
     </header>
 
     <section class="video-strip" id="how-it-works" aria-labelledby="video-title">
