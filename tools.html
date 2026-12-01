@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(l){if(/(^|\.)github\.io$/i.test(l.hostname)){var p=l.pathname.replace(/^\/ai-agents-intelligence-briefs(?=\/|$)/i,"");l.replace("https://projectcrewai.io"+(p||"/")+l.search+l.hash);}})(location);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools we use — Project Crew AI</title>
+<meta name="description" content="The tools Project Crew AI actually uses to run projectcrewai.io, plus our independence and disclosure policy. Affiliate links, when we have them, appear only here and in the newsletter — never inside paid briefs.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://projectcrewai.io/tools.html">
+<link rel="sitemap" type="application/xml" href="https://projectcrewai.io/sitemap.xml">
+<meta name="theme-color" content="#000000">
+<meta property="og:site_name" content="Project Crew AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Tools we use — Project Crew AI">
+<meta property="og:description" content="The tools Project Crew AI actually uses to run projectcrewai.io, plus our independence and disclosure policy.">
+<meta property="og:image" content="https://projectcrewai.io/logo.jpg">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="643">
+<meta property="og:image:alt" content="Project Crew AI logo">
+<meta property="og:url" content="https://projectcrewai.io/tools.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tools we use — Project Crew AI">
+<meta name="twitter:description" content="The tools Project Crew AI actually uses to run projectcrewai.io, plus our independence and disclosure policy.">
+<meta name="twitter:image" content="https://projectcrewai.io/logo.jpg">
+<meta name="twitter:image:alt" content="Project Crew AI logo">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Exo+2:wght@400;500;600&family=Martian+Mono:wght@400;500&family=Michroma&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://projectcrewai.io/#org",
+      "name": "Project Crew AI",
+      "url": "https://projectcrewai.io/",
+      "logo": "https://projectcrewai.io/logo.jpg",
+      "email": "aicellreport@projectcrewai.io",
+      "telephone": "+1-256-229-4068"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://projectcrewai.io/tools.html#page",
+      "url": "https://projectcrewai.io/tools.html",
+      "name": "Tools we use",
+      "description": "The tools Project Crew AI actually uses to run the site, plus our independence and disclosure policy.",
+      "isPartOf": { "@id": "https://projectcrewai.io/#website" },
+      "publisher": { "@id": "https://projectcrewai.io/#org" },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #000;
+    --text: #fff;
+    --muted: rgba(255,255,255,.72);
+    --dim: rgba(255,255,255,.7);
+    --line: rgba(255,255,255,.14);
+    --red: #e10600;
+    --red-hot: #ff3b3b;
+    --card: rgba(255,255,255,.035);
+    --header: 76px;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: #000;
+    color: var(--text);
+    font-family: "Exo 2", "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    z-index: 0;
+    width: 58vw;
+    height: 58vw;
+    border-radius: 50%;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(225,6,0,.34), rgba(225,6,0,0) 68%);
+  }
+  body::before { top: -22vw; left: -16vw; animation: drift 18s ease-in-out infinite; }
+  body::after {
+    right: -20vw;
+    bottom: -18vw;
+    width: 46vw;
+    height: 46vw;
+    background: radial-gradient(circle, rgba(255,40,40,.2), rgba(255,40,40,0) 70%);
+    animation: drift 22s ease-in-out infinite reverse;
+  }
+  @keyframes drift {
+    50% { transform: translate3d(3vw, 2vh, 0) scale(1.06); }
+  }
+  img { max-width: 100%; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+  .skip {
+    position: absolute;
+    left: 12px;
+    top: -48px;
+    z-index: 100;
+    background: #fff;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+  .skip:focus { top: 12px; }
+  :focus-visible { outline: 2px solid var(--red-hot); outline-offset: 3px; }
+  ::selection { background: var(--red); color: #fff; }
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 40;
+    height: var(--header);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 22px;
+    background: #000;
+    border-bottom: 1px solid transparent;
+  }
+  .site-header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(225,6,0,.95), transparent);
+  }
+  .brand { display: flex; align-items: center; margin-right: auto; text-decoration: none; }
+  .brand img { height: 46px; width: auto; max-width: min(240px, 52vw); }
+  .nav-links { display: flex; align-items: center; gap: 2px; }
+  .nav-links a.nav-buy { display: none; }
+  .nav-links a {
+    text-decoration: none;
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 9px 10px;
+    border-radius: 8px;
+  }
+  .nav-links a:hover,
+  .nav-links a[aria-current="page"] { color: #fff; }
+  .nav-links a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--red-hot); }
+  .nav-drop { position: relative; }
+  .nav-drop-btn {
+    background: transparent;
+    border: 0;
+    color: var(--muted);
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 9px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .nav-drop-btn::after {
+    content: "";
+    display: inline-block;
+    margin-left: 6px;
+    border: 4px solid transparent;
+    border-top-color: currentColor;
+    vertical-align: middle;
+    transform: translateY(1px);
+  }
+  .nav-drop-btn:hover,
+  .nav-drop-btn[aria-expanded="true"] { color: #fff; }
+  .nav-drop-btn[aria-expanded="true"] { box-shadow: inset 0 -2px 0 var(--red-hot); }
+  .nav-drop-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 196px;
+    padding: 8px;
+    background: #000;
+    border: 1px solid rgba(225,6,0,.65);
+    border-radius: 12px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.6), 0 0 24px rgba(225,6,0,.2);
+    z-index: 60;
+  }
+  .nav-drop-panel::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -10px;
+    height: 10px;
+  }
+  .nav-drop.open .nav-drop-panel { display: block; }
+  .nav-links .nav-drop-panel a {
+    display: block;
+    text-transform: none;
+    letter-spacing: .01em;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px 12px;
+    color: #fff;
+    box-shadow: none;
+  }
+  .nav-links .nav-drop-panel a:hover,
+  .nav-links .nav-drop-panel a:focus-visible { background: rgba(225,6,0,.18); color: #fff; }
+  .nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,.4);
+    color: #fff;
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 14px 22px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: .01em;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn-primary {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.2), 0 0 28px rgba(225,6,0,.28);
+  }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 0 32px rgba(225,6,0,.55); }
+  .btn-nav { padding: 10px 14px; font-size: 13px; white-space: nowrap; }
+  .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; position: relative; z-index: 1; }
+  main { position: relative; z-index: 1; padding-top: var(--header); }
+  section { padding: 84px 0; scroll-margin-top: 92px; }
+  .page-hero { padding: 72px 0 12px; }
+  .kicker {
+    margin: 0 0 12px;
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--red-hot);
+  }
+  .page-hero h1 {
+    margin: 0;
+    font-family: Michroma, "Arial Narrow", sans-serif;
+    font-size: clamp(28px, 4.2vw, 44px);
+    letter-spacing: -.02em;
+    line-height: 1.15;
+    max-width: 18ch;
+  }
+  .intro-copy { color: var(--muted); max-width: 68ch; margin: 8px 0 0; }
+  .section-title {
+    margin: 0;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: clamp(28px, 4vw, 40px);
+    letter-spacing: -.02em;
+    line-height: 1.1;
+  }
+  .tool-list {
+    list-style: none;
+    margin: 28px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 14px;
+  }
+  .tool-list li {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--card);
+    padding: 20px 22px;
+  }
+  .tool-list h2 {
+    margin: 0 0 6px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: 22px;
+    letter-spacing: -.01em;
+  }
+  .tool-list h2 a { color: var(--red-hot); text-decoration: none; }
+  .tool-list h2 a:hover { color: #fff; }
+  .tool-list p { margin: 0; color: var(--muted); }
+  .strip-box {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: rgba(255,255,255,.035);
+    padding: 22px;
+  }
+  .strip-box .section-title { margin-bottom: 10px; }
+  .policy-list {
+    margin: 16px 0 0;
+    padding: 0 0 0 1.15em;
+    color: var(--muted);
+    max-width: 72ch;
+  }
+  .policy-list li { margin: 0 0 10px; }
+  .policy-list a { color: var(--red-hot); text-decoration: none; }
+  .policy-list a:hover { color: #fff; }
+  footer {
+    position: relative;
+    z-index: 1;
+    padding: 28px 0 40px;
+    text-align: center;
+    color: var(--dim);
+    font-size: 13px;
+  }
+  .footer-mark {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+  }
+  footer a { color: var(--red-hot); text-decoration: none; }
+  footer a:hover { color: #fff; }
+  @media (max-width: 980px) {
+    .nav-toggle { display: inline-flex; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: var(--header);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      padding: 10px 14px 16px;
+      background: #000;
+      border-bottom: 1px solid rgba(225,6,0,.6);
+    }
+    .nav-links.open { display: flex; }
+    .nav-drop { width: 100%; }
+    .nav-drop-btn { width: 100%; text-align: left; padding: 12px 10px; }
+    .nav-drop-panel {
+      position: static;
+      min-width: 0;
+      margin: 0 0 4px 8px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      background: transparent;
+    }
+    .nav-drop-panel::before { display: none; }
+    .nav-links .nav-drop-panel a { padding: 10px 12px; }
+    .nav-links a { padding: 12px 10px; }
+    .nav-links a.nav-buy { display: block; margin-top: 8px; background: #fff; color: #000; text-align: center; border-radius: 10px; font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; letter-spacing: .02em; text-transform: none; }
+    .btn-nav { display: none; }
+  }
+  @media (max-width: 640px) {
+    .wrap { width: min(1120px, calc(100% - 28px)); }
+    .site-header { padding: 0 14px; }
+    section { padding: 64px 0; }
+    .page-hero { padding: 56px 0 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    body::before, body::after { animation: none; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#tools">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/wordmark.png" alt="Project Crew AI" width="1100" height="246"></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="nav-links" id="site-nav" aria-label="Primary">
+    <a href="index.html#deliver">Deliver</a>
+    <a href="index.html#process">Process</a>
+    <a href="index.html#samples">Samples</a>
+    <div class="nav-drop" id="services-menu">
+      <button type="button" class="nav-drop-btn" id="services-btn" aria-expanded="false" aria-controls="services-panel" aria-haspopup="true">Services</button>
+      <div class="nav-drop-panel" id="services-panel" role="menu" aria-labelledby="services-btn">
+        <a role="menuitem" href="index.html#website-design">Website Design</a>
+        <a role="menuitem" href="index.html#ai-integrations">AI Integrations</a>
+      </div>
+    </div>
+    <a href="index.html#about">About</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="index.html#request">Request</a>
+    <a href="index.html#newsletter">Newsletter</a>
+    <a href="tools.html" aria-current="page">Tools</a>
+    <a class="nav-buy" href="https://buy.stripe.com/4gM7sL9HC08NgNJgKU4Ja01" target="_blank" rel="noopener">Buy now - $197 launch price</a>
+  </nav>
+  <a class="btn btn-primary btn-nav" href="https://buy.stripe.com/4gM7sL9HC08NgNJgKU4Ja01" target="_blank" rel="noopener">Buy now - $197 launch price</a>
+</header>
+<main id="tools">
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">How we run the site</p>
+      <h1>Tools we use</h1>
+      <p class="intro-copy">These are the tools we actually use to publish, sell, and support Project Crew AI. Links below are ordinary product links, not affiliate links. If we later add affiliate links, they will appear only on this page and in the newsletter, and we will label them.</p>
+    </header>
+
+    <section aria-labelledby="stack-title">
+      <h2 class="section-title" id="stack-title">The stack</h2>
+      <ul class="tool-list">
+        <li>
+          <h2><a href="https://docs.github.com/en/pages" rel="noopener">GitHub Pages</a></h2>
+          <p>The public site is built from our GitHub repository and also mirrored on GitHub Pages. A short script on each page sends github.io visitors to projectcrewai.io.</p>
+        </li>
+        <li>
+          <h2><a href="https://porkbun.com/" rel="noopener">Porkbun</a></h2>
+          <p>We register the projectcrewai.io domain with Porkbun and serve the live site on Porkbun Starter static hosting, connected to the same GitHub repository.</p>
+        </li>
+        <li>
+          <h2><a href="https://stripe.com/" rel="noopener">Stripe</a></h2>
+          <p>Checkout for Intelligence Briefs runs on Stripe payment links, including the current launch price and any limited-time offers.</p>
+        </li>
+        <li>
+          <h2><a href="https://formspree.io/" rel="noopener">Formspree</a></h2>
+          <p>The “Request a Brief” form and the readiness scorecards send submissions through Formspree, which delivers them to our inbox.</p>
+        </li>
+        <li>
+          <h2><a href="https://kit.com/" rel="noopener">Kit</a></h2>
+          <p>Our free newsletter signup and subscriber list run on Kit. The homepage form and the standalone signup page are both Kit forms.</p>
+        </li>
+        <li>
+          <h2><a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a></h2>
+          <p>We use GoatCounter for privacy-friendly visit counts on projectcrewai.io only. It does not run on the GitHub Pages hostname.</p>
+        </li>
+        <li>
+          <h2><a href="https://gmail.com/" rel="noopener">Gmail</a></h2>
+          <p>We send and receive business email as <a href="mailto:aicellreport@projectcrewai.io">aicellreport@projectcrewai.io</a> through Gmail. We have not independently confirmed a separate Google Workspace subscription, so we are not listing one here.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="policy-title">
+      <div class="strip-box" id="policy">
+        <h2 class="section-title" id="policy-title">Independence &amp; disclosure policy</h2>
+        <p class="intro-copy">Buyers pay us for a source-linked answer they can trust. This policy is how we keep that promise if we ever earn a commission or take a sponsor.</p>
+        <ul class="policy-list">
+          <li>Our briefs are never paid for by the vendors they assess. Sponsors and vendors do not see, edit, or shape a brief’s conclusions.</li>
+          <li>Affiliate links appear only on this page and in the newsletter, never inside paid briefs.</li>
+          <li>Any sponsored content is clearly labeled, for example as “Sponsored” or “Paid advertisement,” and is not presented as independent editorial.</li>
+          <li>We follow the FTC’s endorsement disclosure rules, including <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255" rel="noopener">16 CFR Part 255</a>. If a link or placement can earn us a commission or other material benefit, we will say so clearly and conspicuously next to it.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>
+  <img class="footer-mark" src="images/pa-mark.png" alt="Project Crew AI" width="64" height="64">
+  Produced by a multi-agent investigative cell.<br>
+  Fixed-scope. Source-linked. Challenge-tested.<br>
+  Building intelligence. Together.<br>
+  Contact: <a href="mailto:aicellreport@projectcrewai.io">aicellreport@projectcrewai.io</a> · <a href="tel:+12562294068">(256) 229-4068</a> · <a href="index.html#newsletter">Newsletter</a> · <a href="tools.html">Tools we use</a>
+</footer>
+<script>
+(function () {
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("site-nav");
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "Close" : "Menu";
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) {
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.textContent = "Menu";
+      setServicesOpen(false);
+    }
+  });
+  var servicesMenu = document.getElementById("services-menu");
+  var servicesBtn = document.getElementById("services-btn");
+  var canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  function setServicesOpen(open) {
+    servicesMenu.classList.toggle("open", open);
+    servicesBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  servicesBtn.addEventListener("click", function (event) {
+    event.stopPropagation();
+    setServicesOpen(servicesBtn.getAttribute("aria-expanded") !== "true");
+  });
+  if (canHover) {
+    servicesMenu.addEventListener("mouseenter", function () { setServicesOpen(true); });
+    servicesMenu.addEventListener("mouseleave", function () { setServicesOpen(false); });
+  }
+  document.addEventListener("click", function (event) {
+    if (!servicesMenu.contains(event.target)) setServicesOpen(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && servicesBtn.getAttribute("aria-expanded") === "true") {
+      setServicesOpen(false);
+      servicesBtn.focus();
+    }
+  });
+})();
+</script>
+<script>if(/(^|\.)projectcrewai\.io$/.test(location.hostname)){var gc=document.createElement("script");gc.async=true;gc.src="//gc.zgo.at/count.js";gc.setAttribute("data-goatcounter","https://projectcrewai.goatcounter.com/count");document.body.appendChild(gc);}</script>
+</body>
+</html>
