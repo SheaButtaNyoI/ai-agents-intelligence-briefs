@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(l){if(/(^|\.)github\.io$/i.test(l.hostname)){var p=l.pathname.replace(/^\/ai-agents-intelligence-briefs(?=\/|$)/i,"");l.replace("https://projectcrewai.io"+(p||"/")+l.search+l.hash);}})(location);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoGen Is Archived: What to Use Instead | Project Crew AI</title>
+<meta name="description" content="AutoGen's README says it is archived and advises against production use. Where Microsoft points users, what the alternatives document, and a pilot to choose one. Every claim linked.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://projectcrewai.io/guides/autogen-alternatives.html">
+<link rel="sitemap" type="application/xml" href="https://projectcrewai.io/sitemap.xml">
+<meta name="theme-color" content="#000000">
+<meta property="og:site_name" content="Project Crew AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="AutoGen Is Archived: What to Use Instead | Project Crew AI">
+<meta property="og:description" content="AutoGen's README says it is archived and advises against production use. Where Microsoft points users, what the alternatives document, and a pilot to choose one. Every claim linked.">
+<meta property="og:image" content="https://projectcrewai.io/logo.jpg">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="643">
+<meta property="og:image:alt" content="Project Crew AI logo">
+<meta property="og:url" content="https://projectcrewai.io/guides/autogen-alternatives.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AutoGen Is Archived: What to Use Instead | Project Crew AI">
+<meta name="twitter:description" content="AutoGen's README says it is archived and advises against production use. Where Microsoft points users, what the alternatives document, and a pilot to choose one. Every claim linked.">
+<meta name="twitter:image" content="https://projectcrewai.io/logo.jpg">
+<meta name="twitter:image:alt" content="Project Crew AI logo">
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Exo+2:wght@400;500;600&family=Martian+Mono:wght@400;500&family=Michroma&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": "https://projectcrewai.io/#org", "name": "Project Crew AI", "url": "https://projectcrewai.io/", "logo": "https://projectcrewai.io/logo.jpg", "email": "aicellreport@projectcrewai.io", "telephone": "+1-256-229-4068" },
+    { "@type": "Article", "@id": "https://projectcrewai.io/guides/autogen-alternatives.html#article", "headline": "AutoGen is archived. What should you use instead?", "description": "What AutoGen's own README now says, where its maintainers point, what the alternatives document, and a two-week pilot for choosing one.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": { "@id": "https://projectcrewai.io/#org" }, "publisher": { "@id": "https://projectcrewai.io/#org" }, "mainEntityOfPage": "https://projectcrewai.io/guides/autogen-alternatives.html", "image": "https://projectcrewai.io/logo.jpg", "inLanguage": "en" }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #000;
+    --text: #fff;
+    --muted: rgba(255,255,255,.72);
+    --dim: rgba(255,255,255,.7);
+    --line: rgba(255,255,255,.14);
+    --red: #e10600;
+    --red-hot: #ff3b3b;
+    --card: rgba(255,255,255,.035);
+    --header: 76px;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: #000;
+    color: var(--text);
+    font-family: "Exo 2", "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    z-index: 0;
+    width: 58vw;
+    height: 58vw;
+    border-radius: 50%;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(225,6,0,.34), rgba(225,6,0,0) 68%);
+  }
+  body::before { top: -22vw; left: -16vw; animation: drift 18s ease-in-out infinite; }
+  body::after {
+    right: -20vw;
+    bottom: -18vw;
+    width: 46vw;
+    height: 46vw;
+    background: radial-gradient(circle, rgba(255,40,40,.2), rgba(255,40,40,0) 70%);
+    animation: drift 22s ease-in-out infinite reverse;
+  }
+  @keyframes drift {
+    50% { transform: translate3d(3vw, 2vh, 0) scale(1.06); }
+  }
+  img { max-width: 100%; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+  .skip {
+    position: absolute;
+    left: 12px;
+    top: -48px;
+    z-index: 100;
+    background: #fff;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+  .skip:focus { top: 12px; }
+  :focus-visible { outline: 2px solid var(--red-hot); outline-offset: 3px; }
+  ::selection { background: var(--red); color: #fff; }
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 40;
+    height: var(--header);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 22px;
+    background: #000;
+    border-bottom: 1px solid transparent;
+  }
+  .site-header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(225,6,0,.95), transparent);
+  }
+  .brand { display: flex; align-items: center; margin-right: auto; text-decoration: none; }
+  .brand img { height: 46px; width: auto; max-width: min(240px, 52vw); }
+  .nav-links { display: flex; align-items: center; gap: 2px; }
+  .nav-links a.nav-buy { display: none; }
+  .nav-links a {
+    text-decoration: none;
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 9px 10px;
+    border-radius: 8px;
+  }
+  .nav-links a:hover,
+  .nav-links a[aria-current="page"] { color: #fff; }
+  .nav-links a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--red-hot); }
+  .nav-drop { position: relative; }
+  .nav-drop-btn {
+    background: transparent;
+    border: 0;
+    color: var(--muted);
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 9px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .nav-drop-btn::after {
+    content: "";
+    display: inline-block;
+    margin-left: 6px;
+    border: 4px solid transparent;
+    border-top-color: currentColor;
+    vertical-align: middle;
+    transform: translateY(1px);
+  }
+  .nav-drop-btn:hover,
+  .nav-drop-btn[aria-expanded="true"] { color: #fff; }
+  .nav-drop-btn[aria-expanded="true"] { box-shadow: inset 0 -2px 0 var(--red-hot); }
+  .nav-drop-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 196px;
+    padding: 8px;
+    background: #000;
+    border: 1px solid rgba(225,6,0,.65);
+    border-radius: 12px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.6), 0 0 24px rgba(225,6,0,.2);
+    z-index: 60;
+  }
+  .nav-drop-panel::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -10px;
+    height: 10px;
+  }
+  .nav-drop.open .nav-drop-panel { display: block; }
+  .nav-links .nav-drop-panel a {
+    display: block;
+    text-transform: none;
+    letter-spacing: .01em;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px 12px;
+    color: #fff;
+    box-shadow: none;
+  }
+  .nav-links .nav-drop-panel a:hover,
+  .nav-links .nav-drop-panel a:focus-visible { background: rgba(225,6,0,.18); color: #fff; }
+  .nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,.4);
+    color: #fff;
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 14px 22px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: .01em;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn-primary {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.2), 0 0 28px rgba(225,6,0,.28);
+  }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 0 32px rgba(225,6,0,.55); }
+  .btn-nav { padding: 10px 14px; font-size: 13px; white-space: nowrap; }
+  .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; position: relative; z-index: 1; }
+  main { position: relative; z-index: 1; padding-top: var(--header); }
+  section { padding: 84px 0; scroll-margin-top: 92px; }
+  .page-hero { padding: 72px 0 12px; }
+  .kicker {
+    margin: 0 0 12px;
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--red-hot);
+  }
+  .page-hero h1 {
+    margin: 0;
+    font-family: Michroma, "Arial Narrow", sans-serif;
+    font-size: clamp(28px, 4.2vw, 44px);
+    letter-spacing: -.02em;
+    line-height: 1.15;
+    max-width: 18ch;
+  }
+  .intro-copy { color: var(--muted); max-width: 68ch; margin: 8px 0 0; }
+  .section-title {
+    margin: 0;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: clamp(28px, 4vw, 40px);
+    letter-spacing: -.02em;
+    line-height: 1.1;
+  }
+  .tool-list {
+    list-style: none;
+    margin: 28px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 14px;
+  }
+  .tool-list li {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--card);
+    padding: 20px 22px;
+  }
+  .tool-list h2 {
+    margin: 0 0 6px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: 22px;
+    letter-spacing: -.01em;
+  }
+  .tool-list h2 a { color: var(--red-hot); text-decoration: none; }
+  .tool-list h2 a:hover { color: #fff; }
+  .tool-list p { margin: 0; color: var(--muted); }
+  .strip-box {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: rgba(255,255,255,.035);
+    padding: 22px;
+  }
+  .strip-box .section-title { margin-bottom: 10px; }
+  .policy-list {
+    margin: 16px 0 0;
+    padding: 0 0 0 1.15em;
+    color: var(--muted);
+    max-width: 72ch;
+  }
+  .policy-list li { margin: 0 0 10px; }
+  .policy-list a { color: var(--red-hot); text-decoration: none; }
+  .policy-list a:hover { color: #fff; }
+  footer {
+    position: relative;
+    z-index: 1;
+    padding: 28px 0 40px;
+    text-align: center;
+    color: var(--dim);
+    font-size: 13px;
+  }
+  .footer-mark {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+  }
+  footer a { color: var(--red-hot); text-decoration: none; }
+  footer a:hover { color: #fff; }
+  @media (max-width: 980px) {
+    .nav-toggle { display: inline-flex; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: var(--header);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      padding: 10px 14px 16px;
+      background: #000;
+      border-bottom: 1px solid rgba(225,6,0,.6);
+    }
+    .nav-links.open { display: flex; }
+    .nav-drop { width: 100%; }
+    .nav-drop-btn { width: 100%; text-align: left; padding: 12px 10px; }
+    .nav-drop-panel {
+      position: static;
+      min-width: 0;
+      margin: 0 0 4px 8px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      background: transparent;
+    }
+    .nav-drop-panel::before { display: none; }
+    .nav-links .nav-drop-panel a { padding: 10px 12px; }
+    .nav-links a { padding: 12px 10px; }
+    .nav-links a.nav-buy { display: block; margin-top: 8px; background: #fff; color: #000; text-align: center; border-radius: 10px; font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; letter-spacing: .02em; text-transform: none; }
+    .btn-nav { display: none; }
+  }
+  @media (max-width: 640px) {
+    .wrap { width: min(1120px, calc(100% - 28px)); }
+    .site-header { padding: 0 14px; }
+    section { padding: 64px 0; }
+    .page-hero { padding: 56px 0 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    body::before, body::after { animation: none; }
+    .btn { transition: none; }
+  }
+
+  .article { max-width: 76ch; }
+  .article h2 { margin: 40px 0 10px; font-family: Rajdhani, "Segoe UI", sans-serif; font-size: clamp(24px, 3vw, 32px); letter-spacing: -.01em; line-height: 1.15; }
+  .article p, .article li { color: var(--muted); }
+  .article p strong, .article li strong { color: #fff; }
+  .article a { color: var(--red-hot); text-decoration: none; }
+  .article a:hover { color: #fff; text-decoration: underline; }
+  .article ol, .article ul { padding-left: 1.2em; }
+  .article li { margin: 0 0 8px; }
+  .meta-line { margin: 14px 0 0; font-family: "Martian Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+  .answer-box { margin: 28px 0 0; border: 1px solid var(--line); border-left: 3px solid var(--red-hot); border-radius: 16px; background: var(--card); padding: 20px 22px; }
+  .answer-box p { margin: 0; color: var(--text); }
+  .table-scroll { overflow-x: auto; margin: 16px 0 0; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+  .src-table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 15px; }
+  .src-table th, .src-table td { text-align: left; vertical-align: top; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .src-table tr:last-child td { border-bottom: 0; }
+  .src-table th { font-family: "Martian Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); font-weight: 500; }
+  .src-table td:first-child { color: #fff; font-weight: 600; width: 11em; }
+  @media (max-width: 640px) {
+    .src-table { min-width: 0; }
+    .src-table thead { display: none; }
+    .src-table, .src-table tbody, .src-table tr, .src-table td { display: block; width: auto; }
+    .src-table tr { border-bottom: 1px solid var(--line); padding: 6px 0; }
+    .src-table tr:last-child { border-bottom: 0; }
+    .src-table td { border-bottom: 0; padding: 6px 16px; }
+  }
+  .src-table td { color: var(--muted); }
+  .tag { font-family: "Martian Mono", ui-monospace, monospace; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--red-hot); }
+  .cta-box { margin: 48px 0 0; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.035); padding: 24px 22px; }
+  .cta-box h2 { margin-top: 0; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .btn-ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); }
+  .btn-ghost:hover { border-color: var(--red-hot); }
+  .sources { font-size: 14px; }
+  .sources li { word-break: break-word; }
+  .guide-list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 14px; }
+  .guide-list li { border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 20px 22px; }
+  .guide-list h2 { margin: 0 0 6px; font-family: Rajdhani, "Segoe UI", sans-serif; font-size: 22px; }
+  .guide-list h2 a { color: var(--red-hot); text-decoration: none; }
+  .guide-list h2 a:hover { color: #fff; }
+  .guide-list p { margin: 0; color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#guide">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../index.html"><img src="../images/wordmark.png" alt="Project Crew AI" width="1100" height="246"></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="nav-links" id="site-nav" aria-label="Primary">
+    <a href="../index.html#deliver">Deliver</a>
+    <a href="../index.html#process">Process</a>
+    <a href="../index.html#samples">Samples</a>
+    <div class="nav-drop" id="services-menu">
+      <button type="button" class="nav-drop-btn" id="services-btn" aria-expanded="false" aria-controls="services-panel" aria-haspopup="true">Services</button>
+      <div class="nav-drop-panel" id="services-panel" role="menu" aria-labelledby="services-btn">
+        <a role="menuitem" href="../index.html#website-design">Website Design</a>
+        <a role="menuitem" href="../index.html#ai-integrations">AI Integrations</a>
+      </div>
+    </div>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#faq">FAQ</a>
+    <a href="../index.html#request">Request</a>
+    <a href="../index.html#newsletter">Newsletter</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../guides.html">Guides</a>
+  </nav>
+</header>
+<main id="guide">
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">Guide · AI agent frameworks</p>
+      <h1>AutoGen is archived. What should you use instead?</h1>
+      <p class="meta-line">Published Nov 30, 2026 · Sources last checked Nov 30, 2026</p>
+    </header>
+
+    <article class="article" aria-labelledby="short-answer">
+      <div class="answer-box">
+        <p><strong>Short answer:</strong> Microsoft's AutoGen repository is now archived. Its README says Microsoft no longer provides bug fixes, security fixes, new features or support, advises against production use, and points new users to the Microsoft Agent Framework. OpenAI's Swarm README likewise says Swarm "is now replaced by the OpenAI Agents SDK." Don't start new work on either. Shortlist two frameworks whose documented features match your workflow, and decide with a short pilot on your own tasks rather than on popularity figures.</p>
+      </div>
+
+      <h2 id="short-answer">What the projects' own sources say</h2>
+      <p>Everything below is what each project or vendor states about itself, checked on the date above. Labels such as "production-ready" are the vendor's words, not our assessment.</p>
+      <div class="table-scroll">
+        <table class="src-table">
+          <thead><tr><th scope="col">Project</th><th scope="col">What its own source says</th><th scope="col">Source</th></tr></thead>
+          <tbody>
+            <tr><td>AutoGen</td><td>"Project archived and no longer maintained." No bug fixes, security fixes, new features or support. "We continue to advise against production use." New users should start with Microsoft Agent Framework; existing users are pointed to a migration guide. The GitHub repository is marked archived.</td><td><a href="https://github.com/microsoft/autogen" rel="noopener">README</a></td></tr>
+            <tr><td>Microsoft Agent Framework</td><td>Version 1.0 for .NET and Python announced April 3, 2026, described as "the production-ready release: stable APIs, and a commitment to long-term support." Lists multi-agent orchestration (sequential, concurrent, handoff, group chat, Magentic-One), connectors for several model providers, MCP support, A2A support (with A2A 1.0 support "coming soon"), checkpointing, human-in-the-loop approvals, and migration assistants for AutoGen and Semantic Kernel.</td><td><a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/" rel="noopener">1.0 announcement</a> · <a href="https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/" rel="noopener">migration guide</a></td></tr>
+            <tr><td>OpenAI Swarm</td><td>"Swarm is now replaced by the OpenAI Agents SDK." OpenAI recommends "migrating to the Agents SDK for all production use cases."</td><td><a href="https://github.com/openai/swarm" rel="noopener">README</a></td></tr>
+            <tr><td>OpenAI Agents SDK</td><td>Described as "provider-agnostic." Core concepts listed: agents with instructions, tools, guardrails and handoffs; human-in-the-loop mechanisms; sessions; built-in tracing.</td><td><a href="https://github.com/openai/openai-agents-python" rel="noopener">README</a></td></tr>
+            <tr><td>LangGraph</td><td>Its persistence layer uses checkpointers that "persist a thread's graph state as checkpoints," documented for conversation continuity, human-in-the-loop workflows, time travel and fault tolerance. We did not test recovery behavior.</td><td><a href="https://docs.langchain.com/oss/python/langgraph/persistence" rel="noopener">Persistence docs</a></td></tr>
+            <tr><td>CrewAI</td><td>OSS 1.0 announced October 20, 2025. Crews give language models "defined roles and goals"; Flows are described as "a thin, low-level layer with full control for advanced orchestration"; "Every execution now ships with visibility" through built-in tracing.</td><td><a href="https://crewai.com/blog/crewai-oss-1-0---we-are-going-ga" rel="noopener">1.0 announcement</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Not covered here: Google ADK, AWS Strands Agents and Pydantic AI. We left out vendors' adoption, download and usage figures because we could not independently verify them.</p>
+
+      <h2>If you run AutoGen today</h2>
+      <ol>
+        <li><strong>Treat it as a security question, not just a roadmap one.</strong> The README says vulnerabilities in the project and its dependencies "may remain unaddressed." Check where AutoGen handles sensitive data.</li>
+        <li><strong>Record current behavior first.</strong> Run a fixed set of real tasks and save the outputs, so you can compare after any migration.</li>
+        <li><strong>Read the official migration path</strong> before choosing a replacement. Microsoft publishes an AutoGen-to-Agent-Framework guide; other frameworks may fit your workflow better, but that guide shows what moving within Microsoft's stack involves.</li>
+      </ol>
+
+      <h2>How to choose: a two-week pilot <span class="tag">Our recommendation</span></h2>
+      <p>These are tests we recommend, not claims that every framework supports each feature.</p>
+      <ol>
+        <li><strong>Pick two finalists</strong> from the table whose documented features match your workflow. Treat them as hypotheses, not winners.</li>
+        <li><strong>Run matched tasks.</strong> Use 20 to 50 real tasks with the same model, prompts, tools and budget on both. Record success, latency, tokens and cost per successful task, and repeat runs to see variation.</li>
+        <li><strong>Test failure and recovery</strong> in a sandbox. Kill a run mid-task and restart it. Check that state, pending approvals and tool calls resume correctly.</li>
+        <li><strong>Test approval boundaries.</strong> Put a human approval step in front of every irreversible action and try to bypass it in defined cases.</li>
+        <li><strong>Inspect traces.</strong> For a few failed tasks, check whether an engineer can explain the failure from the trace alone.</li>
+        <li><strong>Price it on the decision date</strong> from current vendor pricing pages: licence, observability, model API, hosting, storage and engineering time.</li>
+        <li><strong>Write rollback rules down before you start</strong>, including who signs off.</li>
+      </ol>
+      <p>A pilot pass is evidence for your workload only, not a general ranking of frameworks.</p>
+
+      <h2>What this guide does not establish</h2>
+      <ul>
+        <li>No production-share ranking, download counts or reliability figures for any framework.</li>
+        <li>No hands-on test of the features listed above. They are what each project documents.</li>
+        <li>Vendor pages change. Re-check each source on the day you decide.</li>
+      </ul>
+
+      <div class="cta-box">
+        <h2>Want the longer version?</h2>
+        <p>Our free 5-page sample brief covers the same frameworks in more depth, with a pilot acceptance sheet you can reuse. Or get the next source-linked comparison by email.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="../AI_Agents_Intelligence_Brief_Sample.pdf">Read the sample brief (PDF)</a>
+          <a class="btn btn-ghost" href="../index.html#newsletter">Get the next comparison free</a>
+        </div>
+        <p style="margin-top:16px">Have one specific question about AI agent platforms? <a href="../index.html#request">Send it to us</a> and we'll tell you whether a brief can answer it.</p>
+      </div>
+
+      <h2>Sources</h2>
+      <ol class="sources">
+        <li>Microsoft AutoGen repository README. <a href="https://github.com/microsoft/autogen" rel="noopener">github.com/microsoft/autogen</a></li>
+        <li>Microsoft, "Microsoft Agent Framework Version 1.0" (Apr 3, 2026). <a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/" rel="noopener">devblogs.microsoft.com</a></li>
+        <li>Microsoft Learn, "AutoGen to Microsoft Agent Framework Migration Guide." <a href="https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/" rel="noopener">learn.microsoft.com</a></li>
+        <li>OpenAI Swarm repository README. <a href="https://github.com/openai/swarm" rel="noopener">github.com/openai/swarm</a></li>
+        <li>OpenAI Agents SDK repository README. <a href="https://github.com/openai/openai-agents-python" rel="noopener">github.com/openai/openai-agents-python</a></li>
+        <li>LangGraph documentation, "Persistence." <a href="https://docs.langchain.com/oss/python/langgraph/persistence" rel="noopener">docs.langchain.com</a></li>
+        <li>CrewAI, "CrewAI OSS 1.0 - We are going GA" (Oct 20, 2025). <a href="https://crewai.com/blog/crewai-oss-1-0---we-are-going-ga" rel="noopener">crewai.com</a></li>
+      </ol>
+      <p>Disclosure: Project Crew AI sells fixed-scope research briefs on AI agent platforms. No vendor named here paid for or reviewed this guide. See our <a href="../tools.html#policy">independence policy</a>.</p>
+    </article>
+
+  </div>
+</main>
+<footer>
+  <img class="footer-mark" src="../images/pa-mark.png" alt="Project Crew AI" width="64" height="64">
+  Produced by a multi-agent investigative cell.<br>
+  Fixed-scope. Source-linked. Challenge-tested.<br>
+  Building intelligence. Together.<br>
+  Contact: <a href="mailto:aicellreport@projectcrewai.io">aicellreport@projectcrewai.io</a> · <a href="tel:+12562294068">(256) 229-4068</a> · <a href="../index.html#newsletter">Newsletter</a> · <a href="../tools.html">Tools we use</a> · <a href="../guides.html">Guides</a>
+</footer>
+<script>
+(function () {
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("site-nav");
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "Close" : "Menu";
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) {
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.textContent = "Menu";
+      setServicesOpen(false);
+    }
+  });
+  var servicesMenu = document.getElementById("services-menu");
+  var servicesBtn = document.getElementById("services-btn");
+  var canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  function setServicesOpen(open) {
+    servicesMenu.classList.toggle("open", open);
+    servicesBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  servicesBtn.addEventListener("click", function (event) {
+    event.stopPropagation();
+    setServicesOpen(servicesBtn.getAttribute("aria-expanded") !== "true");
+  });
+  if (canHover) {
+    servicesMenu.addEventListener("mouseenter", function () { setServicesOpen(true); });
+    servicesMenu.addEventListener("mouseleave", function () { setServicesOpen(false); });
+  }
+  document.addEventListener("click", function (event) {
+    if (!servicesMenu.contains(event.target)) setServicesOpen(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && servicesBtn.getAttribute("aria-expanded") === "true") {
+      setServicesOpen(false);
+      servicesBtn.focus();
+    }
+  });
+})();
+</script>
+<script>if(/(^|\.)projectcrewai\.io$/.test(location.hostname)){var gc=document.createElement("script");gc.async=true;gc.src="//gc.zgo.at/count.js";gc.setAttribute("data-goatcounter","https://projectcrewai.goatcounter.com/count");document.body.appendChild(gc);}</script>
+</body>
+</html>

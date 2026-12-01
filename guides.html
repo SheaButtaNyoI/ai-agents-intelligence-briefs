@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(l){if(/(^|\.)github\.io$/i.test(l.hostname)){var p=l.pathname.replace(/^\/ai-agents-intelligence-briefs(?=\/|$)/i,"");l.replace("https://projectcrewai.io"+(p||"/")+l.search+l.hash);}})(location);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guides: choosing AI agent platforms | Project Crew AI</title>
+<meta name="description" content="Source-linked guides for teams choosing AI agent frameworks and platforms. Every claim linked to its source.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://projectcrewai.io/guides.html">
+<link rel="sitemap" type="application/xml" href="https://projectcrewai.io/sitemap.xml">
+<meta name="theme-color" content="#000000">
+<meta property="og:site_name" content="Project Crew AI">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Guides: choosing AI agent platforms | Project Crew AI">
+<meta property="og:description" content="Source-linked guides for teams choosing AI agent frameworks and platforms. Every claim linked to its source.">
+<meta property="og:image" content="https://projectcrewai.io/logo.jpg">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="643">
+<meta property="og:image:alt" content="Project Crew AI logo">
+<meta property="og:url" content="https://projectcrewai.io/guides.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guides: choosing AI agent platforms | Project Crew AI">
+<meta name="twitter:description" content="Source-linked guides for teams choosing AI agent frameworks and platforms. Every claim linked to its source.">
+<meta name="twitter:image" content="https://projectcrewai.io/logo.jpg">
+<meta name="twitter:image:alt" content="Project Crew AI logo">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Exo+2:wght@400;500;600&family=Martian+Mono:wght@400;500&family=Michroma&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": "https://projectcrewai.io/#org", "name": "Project Crew AI", "url": "https://projectcrewai.io/", "logo": "https://projectcrewai.io/logo.jpg", "email": "aicellreport@projectcrewai.io", "telephone": "+1-256-229-4068" },
+    { "@type": "CollectionPage", "@id": "https://projectcrewai.io/guides.html#page", "url": "https://projectcrewai.io/guides.html", "name": "Guides", "description": "Source-linked guides on choosing AI agent frameworks and platforms.", "publisher": { "@id": "https://projectcrewai.io/#org" }, "inLanguage": "en" }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #000;
+    --text: #fff;
+    --muted: rgba(255,255,255,.72);
+    --dim: rgba(255,255,255,.7);
+    --line: rgba(255,255,255,.14);
+    --red: #e10600;
+    --red-hot: #ff3b3b;
+    --card: rgba(255,255,255,.035);
+    --header: 76px;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: #000;
+    color: var(--text);
+    font-family: "Exo 2", "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before,
+  body::after {
+    content: "";
+    position: fixed;
+    z-index: 0;
+    width: 58vw;
+    height: 58vw;
+    border-radius: 50%;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(225,6,0,.34), rgba(225,6,0,0) 68%);
+  }
+  body::before { top: -22vw; left: -16vw; animation: drift 18s ease-in-out infinite; }
+  body::after {
+    right: -20vw;
+    bottom: -18vw;
+    width: 46vw;
+    height: 46vw;
+    background: radial-gradient(circle, rgba(255,40,40,.2), rgba(255,40,40,0) 70%);
+    animation: drift 22s ease-in-out infinite reverse;
+  }
+  @keyframes drift {
+    50% { transform: translate3d(3vw, 2vh, 0) scale(1.06); }
+  }
+  img { max-width: 100%; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+  .skip {
+    position: absolute;
+    left: 12px;
+    top: -48px;
+    z-index: 100;
+    background: #fff;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+  .skip:focus { top: 12px; }
+  :focus-visible { outline: 2px solid var(--red-hot); outline-offset: 3px; }
+  ::selection { background: var(--red); color: #fff; }
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 40;
+    height: var(--header);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 22px;
+    background: #000;
+    border-bottom: 1px solid transparent;
+  }
+  .site-header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(225,6,0,.95), transparent);
+  }
+  .brand { display: flex; align-items: center; margin-right: auto; text-decoration: none; }
+  .brand img { height: 46px; width: auto; max-width: min(240px, 52vw); }
+  .nav-links { display: flex; align-items: center; gap: 2px; }
+  .nav-links a.nav-buy { display: none; }
+  .nav-links a {
+    text-decoration: none;
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 9px 10px;
+    border-radius: 8px;
+  }
+  .nav-links a:hover,
+  .nav-links a[aria-current="page"] { color: #fff; }
+  .nav-links a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--red-hot); }
+  .nav-drop { position: relative; }
+  .nav-drop-btn {
+    background: transparent;
+    border: 0;
+    color: var(--muted);
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 9px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .nav-drop-btn::after {
+    content: "";
+    display: inline-block;
+    margin-left: 6px;
+    border: 4px solid transparent;
+    border-top-color: currentColor;
+    vertical-align: middle;
+    transform: translateY(1px);
+  }
+  .nav-drop-btn:hover,
+  .nav-drop-btn[aria-expanded="true"] { color: #fff; }
+  .nav-drop-btn[aria-expanded="true"] { box-shadow: inset 0 -2px 0 var(--red-hot); }
+  .nav-drop-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 196px;
+    padding: 8px;
+    background: #000;
+    border: 1px solid rgba(225,6,0,.65);
+    border-radius: 12px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.6), 0 0 24px rgba(225,6,0,.2);
+    z-index: 60;
+  }
+  .nav-drop-panel::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -10px;
+    height: 10px;
+  }
+  .nav-drop.open .nav-drop-panel { display: block; }
+  .nav-links .nav-drop-panel a {
+    display: block;
+    text-transform: none;
+    letter-spacing: .01em;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px 12px;
+    color: #fff;
+    box-shadow: none;
+  }
+  .nav-links .nav-drop-panel a:hover,
+  .nav-links .nav-drop-panel a:focus-visible { background: rgba(225,6,0,.18); color: #fff; }
+  .nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,.4);
+    color: #fff;
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 14px 22px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: .01em;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn-primary {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.2), 0 0 28px rgba(225,6,0,.28);
+  }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 0 32px rgba(225,6,0,.55); }
+  .btn-nav { padding: 10px 14px; font-size: 13px; white-space: nowrap; }
+  .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; position: relative; z-index: 1; }
+  main { position: relative; z-index: 1; padding-top: var(--header); }
+  section { padding: 84px 0; scroll-margin-top: 92px; }
+  .page-hero { padding: 72px 0 12px; }
+  .kicker {
+    margin: 0 0 12px;
+    font-family: "Martian Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--red-hot);
+  }
+  .page-hero h1 {
+    margin: 0;
+    font-family: Michroma, "Arial Narrow", sans-serif;
+    font-size: clamp(28px, 4.2vw, 44px);
+    letter-spacing: -.02em;
+    line-height: 1.15;
+    max-width: 18ch;
+  }
+  .intro-copy { color: var(--muted); max-width: 68ch; margin: 8px 0 0; }
+  .section-title {
+    margin: 0;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: clamp(28px, 4vw, 40px);
+    letter-spacing: -.02em;
+    line-height: 1.1;
+  }
+  .tool-list {
+    list-style: none;
+    margin: 28px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 14px;
+  }
+  .tool-list li {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--card);
+    padding: 20px 22px;
+  }
+  .tool-list h2 {
+    margin: 0 0 6px;
+    font-family: Rajdhani, "Segoe UI", sans-serif;
+    font-size: 22px;
+    letter-spacing: -.01em;
+  }
+  .tool-list h2 a { color: var(--red-hot); text-decoration: none; }
+  .tool-list h2 a:hover { color: #fff; }
+  .tool-list p { margin: 0; color: var(--muted); }
+  .strip-box {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: rgba(255,255,255,.035);
+    padding: 22px;
+  }
+  .strip-box .section-title { margin-bottom: 10px; }
+  .policy-list {
+    margin: 16px 0 0;
+    padding: 0 0 0 1.15em;
+    color: var(--muted);
+    max-width: 72ch;
+  }
+  .policy-list li { margin: 0 0 10px; }
+  .policy-list a { color: var(--red-hot); text-decoration: none; }
+  .policy-list a:hover { color: #fff; }
+  footer {
+    position: relative;
+    z-index: 1;
+    padding: 28px 0 40px;
+    text-align: center;
+    color: var(--dim);
+    font-size: 13px;
+  }
+  .footer-mark {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+  }
+  footer a { color: var(--red-hot); text-decoration: none; }
+  footer a:hover { color: #fff; }
+  @media (max-width: 980px) {
+    .nav-toggle { display: inline-flex; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: var(--header);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      padding: 10px 14px 16px;
+      background: #000;
+      border-bottom: 1px solid rgba(225,6,0,.6);
+    }
+    .nav-links.open { display: flex; }
+    .nav-drop { width: 100%; }
+    .nav-drop-btn { width: 100%; text-align: left; padding: 12px 10px; }
+    .nav-drop-panel {
+      position: static;
+      min-width: 0;
+      margin: 0 0 4px 8px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      background: transparent;
+    }
+    .nav-drop-panel::before { display: none; }
+    .nav-links .nav-drop-panel a { padding: 10px 12px; }
+    .nav-links a { padding: 12px 10px; }
+    .nav-links a.nav-buy { display: block; margin-top: 8px; background: #fff; color: #000; text-align: center; border-radius: 10px; font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; letter-spacing: .02em; text-transform: none; }
+    .btn-nav { display: none; }
+  }
+  @media (max-width: 640px) {
+    .wrap { width: min(1120px, calc(100% - 28px)); }
+    .site-header { padding: 0 14px; }
+    section { padding: 64px 0; }
+    .page-hero { padding: 56px 0 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    body::before, body::after { animation: none; }
+    .btn { transition: none; }
+  }
+
+  .article { max-width: 76ch; }
+  .article h2 { margin: 40px 0 10px; font-family: Rajdhani, "Segoe UI", sans-serif; font-size: clamp(24px, 3vw, 32px); letter-spacing: -.01em; line-height: 1.15; }
+  .article p, .article li { color: var(--muted); }
+  .article p strong, .article li strong { color: #fff; }
+  .article a { color: var(--red-hot); text-decoration: none; }
+  .article a:hover { color: #fff; text-decoration: underline; }
+  .article ol, .article ul { padding-left: 1.2em; }
+  .article li { margin: 0 0 8px; }
+  .meta-line { margin: 14px 0 0; font-family: "Martian Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+  .answer-box { margin: 28px 0 0; border: 1px solid var(--line); border-left: 3px solid var(--red-hot); border-radius: 16px; background: var(--card); padding: 20px 22px; }
+  .answer-box p { margin: 0; color: var(--text); }
+  .table-scroll { overflow-x: auto; margin: 16px 0 0; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+  .src-table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 15px; }
+  .src-table th, .src-table td { text-align: left; vertical-align: top; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .src-table tr:last-child td { border-bottom: 0; }
+  .src-table th { font-family: "Martian Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); font-weight: 500; }
+  .src-table td:first-child { color: #fff; font-weight: 600; width: 11em; }
+  @media (max-width: 640px) {
+    .src-table { min-width: 0; }
+    .src-table thead { display: none; }
+    .src-table, .src-table tbody, .src-table tr, .src-table td { display: block; width: auto; }
+    .src-table tr { border-bottom: 1px solid var(--line); padding: 6px 0; }
+    .src-table tr:last-child { border-bottom: 0; }
+    .src-table td { border-bottom: 0; padding: 6px 16px; }
+  }
+  .src-table td { color: var(--muted); }
+  .tag { font-family: "Martian Mono", ui-monospace, monospace; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--red-hot); }
+  .cta-box { margin: 48px 0 0; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.035); padding: 24px 22px; }
+  .cta-box h2 { margin-top: 0; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .btn-ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); }
+  .btn-ghost:hover { border-color: var(--red-hot); }
+  .sources { font-size: 14px; }
+  .sources li { word-break: break-word; }
+  .guide-list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 14px; }
+  .guide-list li { border: 1px solid var(--line); border-radius: 16px; background: var(--card); padding: 20px 22px; }
+  .guide-list h2 { margin: 0 0 6px; font-family: Rajdhani, "Segoe UI", sans-serif; font-size: 22px; }
+  .guide-list h2 a { color: var(--red-hot); text-decoration: none; }
+  .guide-list h2 a:hover { color: #fff; }
+  .guide-list p { margin: 0; color: var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#guides">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/wordmark.png" alt="Project Crew AI" width="1100" height="246"></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="nav-links" id="site-nav" aria-label="Primary">
+    <a href="index.html#deliver">Deliver</a>
+    <a href="index.html#process">Process</a>
+    <a href="index.html#samples">Samples</a>
+    <div class="nav-drop" id="services-menu">
+      <button type="button" class="nav-drop-btn" id="services-btn" aria-expanded="false" aria-controls="services-panel" aria-haspopup="true">Services</button>
+      <div class="nav-drop-panel" id="services-panel" role="menu" aria-labelledby="services-btn">
+        <a role="menuitem" href="index.html#website-design">Website Design</a>
+        <a role="menuitem" href="index.html#ai-integrations">AI Integrations</a>
+      </div>
+    </div>
+    <a href="index.html#about">About</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="index.html#request">Request</a>
+    <a href="index.html#newsletter">Newsletter</a>
+    <a href="tools.html">Tools</a>
+    <a href="guides.html">Guides</a>
+  </nav>
+</header>
+<main id="guides">
+  <div class="wrap">
+    <header class="page-hero">
+      <p class="kicker">Guides</p>
+      <h1>Choosing AI agent platforms</h1>
+      <p class="intro-copy">Short, source-linked guides for teams deciding which AI agent framework or platform to use. Every claim links to the project's or vendor's own source, checked on the date shown.</p>
+    </header>
+    <section aria-labelledby="guides-title" style="padding-top:32px">
+      <h2 class="section-title" id="guides-title">All guides</h2>
+      <ul class="guide-list">
+        <li>
+          <h2><a href="guides/autogen-alternatives.html">AutoGen is archived. What should you use instead?</a></h2>
+          <p>What AutoGen's README now says, where Microsoft points users, what Microsoft Agent Framework, the OpenAI Agents SDK, LangGraph and CrewAI document, and a two-week pilot for choosing. Nov 30, 2026.</p>
+        </li>
+      </ul>
+      <p class="intro-copy" style="margin-top:28px">Want the next guide by email? <a href="index.html#newsletter" style="color:var(--red-hot);text-decoration:none">Subscribe free</a>. Or read our <a href="AI_Agents_Intelligence_Brief_Sample.pdf" style="color:var(--red-hot);text-decoration:none">sample brief (PDF)</a>.</p>
+    </section>
+
+  </div>
+</main>
+<footer>
+  <img class="footer-mark" src="images/pa-mark.png" alt="Project Crew AI" width="64" height="64">
+  Produced by a multi-agent investigative cell.<br>
+  Fixed-scope. Source-linked. Challenge-tested.<br>
+  Building intelligence. Together.<br>
+  Contact: <a href="mailto:aicellreport@projectcrewai.io">aicellreport@projectcrewai.io</a> · <a href="tel:+12562294068">(256) 229-4068</a> · <a href="index.html#newsletter">Newsletter</a> · <a href="tools.html">Tools we use</a> · <a href="guides.html">Guides</a>
+</footer>
+<script>
+(function () {
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("site-nav");
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "Close" : "Menu";
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) {
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.textContent = "Menu";
+      setServicesOpen(false);
+    }
+  });
+  var servicesMenu = document.getElementById("services-menu");
+  var servicesBtn = document.getElementById("services-btn");
+  var canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  function setServicesOpen(open) {
+    servicesMenu.classList.toggle("open", open);
+    servicesBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  servicesBtn.addEventListener("click", function (event) {
+    event.stopPropagation();
+    setServicesOpen(servicesBtn.getAttribute("aria-expanded") !== "true");
+  });
+  if (canHover) {
+    servicesMenu.addEventListener("mouseenter", function () { setServicesOpen(true); });
+    servicesMenu.addEventListener("mouseleave", function () { setServicesOpen(false); });
+  }
+  document.addEventListener("click", function (event) {
+    if (!servicesMenu.contains(event.target)) setServicesOpen(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && servicesBtn.getAttribute("aria-expanded") === "true") {
+      setServicesOpen(false);
+      servicesBtn.focus();
+    }
+  });
+})();
+</script>
+<script>if(/(^|\.)projectcrewai\.io$/.test(location.hostname)){var gc=document.createElement("script");gc.async=true;gc.src="//gc.zgo.at/count.js";gc.setAttribute("data-goatcounter","https://projectcrewai.goatcounter.com/count");document.body.appendChild(gc);}</script>
+</body>
+</html>

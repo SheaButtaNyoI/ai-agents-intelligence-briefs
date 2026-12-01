@@ -35,4 +35,14 @@
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://projectcrewai.io/guides.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://projectcrewai.io/guides/autogen-alternatives.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
