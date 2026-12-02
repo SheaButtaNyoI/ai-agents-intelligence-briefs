@@ -1037,6 +1037,64 @@
     .site-header { padding: 0 14px; }
     section { padding: 64px 0; }
   }
+
+  .mobile-cta,
+  .mobile-cta-bar { display: none; }
+  @media (max-width: 768px) {
+    .mobile-cta {
+      display: block;
+      padding: 14px 0 16px;
+      border-bottom: 1px solid var(--red);
+      background: rgba(225,6,0,.12);
+      box-shadow: 0 10px 28px rgba(225,6,0,.22);
+    }
+    .mobile-cta-kicker {
+      margin: 0 0 10px;
+      font-family: Rajdhani, "Segoe UI", sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 1.25;
+      color: #fff;
+    }
+    .mobile-cta .btn,
+    .mobile-cta-bar .btn {
+      width: 100%;
+      min-height: 48px;
+      font-size: 17px;
+      padding: 14px 18px;
+    }
+    .cm-ended .mobile-cta .cm-after,
+    .cm-ended .mobile-cta-bar .btn.cm-after {
+      display: flex !important;
+    }
+    .cm-ended .mobile-cta-kicker.cm-after {
+      display: block !important;
+    }
+    .mobile-cta-secondary {
+      display: block;
+      margin-top: 10px;
+      text-align: center;
+      color: var(--red-hot);
+      font-family: Rajdhani, "Segoe UI", sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .mobile-cta-secondary:hover { color: #fff; }
+    .mobile-cta-bar {
+      display: block;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 35;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      background: #000;
+      border-top: 1px solid rgba(225,6,0,.65);
+      box-shadow: 0 -12px 28px rgba(0,0,0,.55);
+    }
+    body { padding-bottom: 76px; }
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .js .reveal { opacity: 1; transform: none; }
@@ -1088,6 +1146,15 @@
 </header>
 
 <main id="top">
+  <div class="mobile-cta" role="region" aria-label="Current Intelligence Brief offer">
+    <div class="wrap">
+      <p class="mobile-cta-kicker cm-only">Cyber Monday: one Intelligence Brief for $100, ends Friday, Dec 4</p>
+      <p class="mobile-cta-kicker cm-after">One Intelligence Brief — $197 launch price</p>
+      <a class="btn btn-primary cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener" data-goatcounter-click="mobile-top-cta-100">Buy now - $100 Cyber Monday</a>
+      <a class="btn btn-primary cm-after" href="https://buy.stripe.com/4gM7sL9HC08NgNJgKU4Ja01" target="_blank" rel="noopener" data-goatcounter-click="mobile-top-cta-197">Buy now - $197 launch price</a>
+      <a class="mobile-cta-secondary" href="#samples" data-goatcounter-click="mobile-top-cta-sample">Read a sample</a>
+    </div>
+  </div>
   <div class="wrap">
     <header class="hero">
       <div class="hero-grid">
@@ -1500,6 +1567,10 @@
     </footer>
   </div>
 </main>
+<div class="mobile-cta-bar" role="region" aria-label="Buy an Intelligence Brief">
+  <a class="btn btn-primary cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener" data-goatcounter-click="mobile-sticky-cta-100">Buy now - $100 Cyber Monday</a>
+  <a class="btn btn-primary cm-after" href="https://buy.stripe.com/4gM7sL9HC08NgNJgKU4Ja01" target="_blank" rel="noopener" data-goatcounter-click="mobile-sticky-cta-197">Buy now - $197 launch price</a>
+</div>
 <noscript><style>.intro{display:none !important}</style></noscript>
 <script>
 (function () {
