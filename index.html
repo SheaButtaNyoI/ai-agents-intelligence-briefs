@@ -896,6 +896,14 @@
     .clip-row { grid-template-columns: 1fr; gap: 16px; }
     .clip-row .video-frame { width: 100%; max-width: 320px; margin: 0 auto; }
   }
+  .hero-and-videos { display: flex; flex-direction: column; }
+  .early-videos { display: flex; flex-direction: column; }
+  @media (max-width: 768px) {
+    .early-videos { order: -1; }
+    .early-videos .clip-row .clip-copy { order: -1; }
+    .early-videos .clip-row .video-frame { width: 100%; max-width: 240px; margin: 0 auto; }
+    .hero-and-videos > .hero { padding-top: 36px; }
+  }
   .claim-list .num { flex-shrink: 0; }
   .process-pair { display: grid; grid-template-columns: 1.15fr .85fr; gap: 16px; align-items: start; }
   .claim-card {
@@ -1156,6 +1164,7 @@
     </div>
   </div>
   <div class="wrap">
+    <div class="hero-and-videos">
     <header class="hero">
       <div class="hero-grid">
         <div class="hero-copy">
@@ -1185,13 +1194,31 @@
       </div>
     </header>
 
+    <div class="early-videos">
+    <section class="video-strip" id="build-or-buy" aria-labelledby="clip-a-title">
+      <div class="strip-box clip-row">
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" width="720" height="1280" poster="media/build-or-buy-poster.jpg" aria-label="Video: voice agents and the build-or-buy decision">
+            <source src="media/build-or-buy.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="media/build-or-buy.mp4">Download the video (MP4)</a>.
+          </video>
+        </div>
+        <div class="clip-copy">
+          <p class="eyebrow">Build or buy?</p>
+          <h2 id="clip-a-title">Voice agents, and the build-or-buy call</h2>
+          <p>What actually makes a voice agent work, and when to build instead of buy. It's the kind of decision a brief is made for.</p>
+          <p class="video-note">1:03 · Captioned.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="video-strip" id="how-it-works" aria-labelledby="video-title">
       <div class="strip-box">
         <p class="eyebrow">Watch</p>
         <h2 id="video-title">See how it works</h2>
         <p>One question in, a fixed-scope, source-linked brief out. The whole process in under 90 seconds.</p>
         <div class="video-frame">
-          <video controls playsinline preload="none" width="1280" height="720" poster="media/explainer-poster.jpg" aria-label="Project Crew AI explainer video: how an intelligence brief is made">
+          <video controls playsinline preload="metadata" width="1280" height="720" poster="media/explainer-poster.jpg" aria-label="Project Crew AI explainer video: how an intelligence brief is made">
             <source src="media/explainer.mp4" type="video/mp4">
             Your browser can't play this video. <a href="media/explainer.mp4">Download the explainer (MP4)</a>.
           </video>
@@ -1199,6 +1226,8 @@
         <p class="video-note">1:24 · Captions are built into the video.</p>
       </div>
     </section>
+    </div>
+    </div>
 
     <section class="choice-strip" aria-labelledby="which-title">
       <div class="strip-box">
@@ -1240,23 +1269,6 @@
         <article class="topic reveal"><b>AI SDR / sales agent tools</b></article>
         <article class="topic reveal"><b>Observability & agent ops</b></article>
         <article class="topic reveal"><b>Enterprise agent shortlists</b></article>
-      </div>
-    </section>
-
-    <section class="video-strip" id="build-or-buy" aria-labelledby="clip-a-title">
-      <div class="strip-box clip-row">
-        <div class="video-frame">
-          <video controls playsinline preload="none" width="720" height="1280" poster="media/build-or-buy-poster.jpg" aria-label="Video: voice agents and the build-or-buy decision">
-            <source src="media/build-or-buy.mp4" type="video/mp4">
-            Your browser can't play this video. <a href="media/build-or-buy.mp4">Download the video (MP4)</a>.
-          </video>
-        </div>
-        <div class="clip-copy">
-          <p class="eyebrow">Build or buy?</p>
-          <h2 id="clip-a-title">Voice agents, and the build-or-buy call</h2>
-          <p>What actually makes a voice agent work, and when to build instead of buy. It's the kind of decision a brief is made for.</p>
-          <p class="video-note">1:03 · Captioned.</p>
-        </div>
       </div>
     </section>
 
