@@ -8,7 +8,7 @@ Project Crew AI produces decision-ready, source-linked intelligence briefs on AI
 - **Also available:** custom website design and custom AI integrations (custom quote after a free consult).
 - **Samples:** [Multi-Agent Frameworks (5 pages, 13 sources)](https://projectcrewai.io/AI_Agents_Intelligence_Brief_Sample.pdf) · [AI and 2027 (7 pages, 26 sources)](https://projectcrewai.io/ai-and-2027.pdf)
 - **Scorecards:** [Research brief](https://projectcrewai.io/scorecards/brief.html) · [Website](https://projectcrewai.io/scorecards/website.html) · [AI integration](https://projectcrewai.io/scorecards/ai.html)
-- **Contact:** aicellreport@projectcrewai.io · (256) 229-4068
+- **Contact:** aicellreport@projectcrewai.io · (256) 804-0061
 
 ## Hosting
 
