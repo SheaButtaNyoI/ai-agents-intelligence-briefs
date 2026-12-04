@@ -1862,6 +1862,46 @@
 })();
 </script>
 <script>if(/(^|\.)projectcrewai\.io$/.test(location.hostname)){var gc=document.createElement("script");gc.async=true;gc.src="//gc.zgo.at/count.js";gc.setAttribute("data-goatcounter","https://projectcrewai.goatcounter.com/count");document.body.appendChild(gc);}</script>
+<script>
+(function(){
+  if(!/(^|\.)projectcrewai\.io$/.test(location.hostname))return;
+  var q=[],marks=[25,50,75,90],timer;
+  function flush(){
+    if(!window.goatcounter||!goatcounter.count)return;
+    while(q.length)goatcounter.count(q.shift());
+    if(timer){clearInterval(timer);timer=0;}
+  }
+  function send(path,title){q.push({path:path,title:title,event:true});flush();}
+  timer=setInterval(flush,200);
+  function slugOf(v){
+    var s=(v.querySelector("source[src]")||v).getAttribute("src")||"";
+    return s.split(/[?#]/)[0].split("/").pop().replace(/\.[^.]+$/,"")||"video";
+  }
+  function pct(v){
+    return(v.duration&&isFinite(v.duration)&&v.duration>0)?Math.min(100,Math.floor(v.currentTime/v.duration*100)):0;
+  }
+  document.querySelectorAll("video").forEach(function(v){
+    var slug=slugOf(v),seen={},max=0,pre="video-"+slug+"-";
+    function once(name,title){if(seen[name])return;seen[name]=1;send(pre+name,title);}
+    function progress(){
+      var p=pct(v);if(p>max)max=p;
+      marks.forEach(function(m){if(p>=m)once(String(m),"Video "+slug+": "+m+"%");});
+    }
+    function leave(){
+      if(v.ended||max<=0)return;
+      var b=Math.min(90,Math.floor(max/10)*10);
+      once("left-at-"+b,"Video "+slug+": left at "+b+"%");
+    }
+    v.addEventListener("play",function(){once("start","Video "+slug+": start");});
+    v.addEventListener("timeupdate",progress);
+    v.addEventListener("seeked",progress);
+    v.addEventListener("ended",function(){progress();once("complete","Video "+slug+": complete");});
+    v.addEventListener("pause",function(){if(!v.ended)leave();});
+    window.addEventListener("pagehide",leave);
+    document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")leave();});
+  });
+})();
+</script>
 <script>(function(){var end=Date.parse("2026-12-04T23:59:00-06:00"),d=document.documentElement,c=document.getElementById("cm-countdown"),t;function tick(){var ms=end-Date.now();if(ms<=0){d.classList.add("cm-ended");var b=document.getElementById("cyber-monday");if(b)b.remove();document.querySelectorAll(".cm-only").forEach(function(e){e.remove();});clearInterval(t);return;}var h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),s=Math.floor(ms%60000/1000);if(c)c.textContent="Ends in "+h+"h "+(m<10?"0":"")+m+"m "+(s<10?"0":"")+s+"s.";}tick();t=setInterval(tick,1000);})();</script>
 </body>
 </html>
