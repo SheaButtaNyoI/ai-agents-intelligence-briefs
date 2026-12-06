@@ -74,19 +74,7 @@
    "description": "One question or topic of your choice in the AI agents space. A multi-agent investigative cell researches public primary sources, stress-tests claims, and delivers a fixed-scope, source-linked 5–8 page PDF within 48 hours after payment is confirmed.",
    "areaServed": "Worldwide",
    "url": "https://projectcrewai.io/#request",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Cyber Monday price",
-     "price": "100",
-     "priceCurrency": "USD",
-     "priceValidUntil": "2026-12-04",
-     "validThrough": "2026-12-04T23:59:00-06:00",
-     "availability": "https://schema.org/LimitedAvailability",
-     "description": "Cyber Monday: one Intelligence Brief for $100, ends Friday, Dec 4, 2026, 11:59 PM CT.",
-     "url": "https://projectcrewai.io/#cyber-monday"
-    },
-    {
+   "offers": {
      "@type": "Offer",
      "name": "Standard price",
      "price": "297",
@@ -94,8 +82,7 @@
      "availability": "https://schema.org/InStock",
      "description": "$297 per brief.",
      "url": "https://projectcrewai.io/#request"
-    }
-   ]
+   }
   },
   {
    "@type": "Service",
@@ -813,23 +800,11 @@
   .service-card > .turnaround { margin: 16px 0 0; color: var(--muted); }
   .score-link { display: inline-block; margin-top: 12px; color: var(--red-hot); font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; font-size: 16px; }
   .score-link:hover { color: #fff; }
-  .cm-promo { margin: 22px 0; padding: 18px 20px; border: 1px solid var(--red); border-radius: 14px; background: rgba(225,6,0,.12); box-shadow: 0 0 28px rgba(225,6,0,.25); max-width: 68ch; }
-  .cm-promo-title { margin: 0 0 6px; font-size: 20px; font-weight: 700; color: #fff; }
-  .cm-promo-sub { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
-  .cm-countdown { font-variant-numeric: tabular-nums; color: #fff; font-weight: 700; }
-  .cm-promo .btn { margin-top: 2px; }
-  .cm-ended .cm-only { display: none !important; }
-  .cm-after { display: none !important; }
-  .cm-ended a.btn.cm-after { display: inline-flex !important; }
-  .cm-ended p.cm-after { display: block !important; }
-  .cm-ended .nav-links a.nav-buy.cm-after { display: none !important; }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr); gap: 44px; align-items: center; }
   .hero h1.hero-q { font-size: clamp(30px, 4.6vw, 54px); line-height: 1.08; max-width: 18ch; }
   .hero-sub { margin: 18px 0 0; font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; font-size: clamp(21px, 2.4vw, 28px); line-height: 1.2; color: #fff; max-width: 34ch; }
   .hero-who { font-size: 17px; margin-top: 14px; }
   .hero .hero-actions { margin-top: 22px; }
-  .hero .cm-promo { margin: 22px 0 0; }
-  .hero .cm-promo-sub { margin-bottom: 0; }
   .btn-soft { white-space: normal; text-align: center; }
   .hero-links { margin: 6px 0 0; }
   .hero-proof { margin: 0; }
@@ -1068,9 +1043,7 @@
     .nav-links .nav-drop-panel a { padding: 10px 12px; }
     .nav-links a { padding: 12px 10px; }
     .nav-links a.nav-buy { display: block; margin-top: 8px; background: #fff; color: #000; text-align: center; border-radius: 10px; font-family: Rajdhani, "Segoe UI", sans-serif; font-weight: 700; letter-spacing: .02em; text-transform: none; }
-    .cm-ended .nav-links a.nav-buy.cm-after { display: block !important; }
     .btn-nav { display: none; }
-    .cm-ended a.btn.btn-nav.cm-after { display: none !important; }
     .metrics, .topic-grid, .deliver-grid, .sample-grid { grid-template-columns: 1fr 1fr; }
     .about-grid, .contact-grid, .pipe-track, .process-pair { grid-template-columns: 1fr; }
     .pipe-track { gap: 0; }
@@ -1115,13 +1088,6 @@
       min-height: 48px;
       font-size: 17px;
       padding: 14px 18px;
-    }
-    .cm-ended .mobile-cta .cm-after,
-    .cm-ended .mobile-cta-bar .btn.cm-after {
-      display: flex !important;
-    }
-    .cm-ended .mobile-cta-kicker.cm-after {
-      display: block !important;
     }
     .mobile-cta-secondary {
       display: block;
@@ -1194,20 +1160,16 @@
     <a href="#request">Request</a>
     <a href="#contact">Contact</a>
     <a href="#newsletter">Newsletter</a>
-    <a class="nav-buy cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Cyber Monday - $100</a>
-    <a class="nav-buy cm-after" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
+    <a class="nav-buy" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
   </nav>
-  <a class="btn btn-primary btn-nav cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Buy now - $100 Cyber Monday</a>
-  <a class="btn btn-primary btn-nav cm-after" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
+  <a class="btn btn-primary btn-nav" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
 </header>
 
 <main id="top">
   <div class="mobile-cta" role="region" aria-label="Current Intelligence Brief offer">
     <div class="wrap">
-      <p class="mobile-cta-kicker cm-only">Cyber Monday: one Intelligence Brief for $100, ends Friday, Dec 4</p>
-      <p class="mobile-cta-kicker cm-after">One Intelligence Brief — $297 per brief.</p>
-      <a class="btn btn-primary cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener" data-goatcounter-click="mobile-top-cta-100">Buy now - $100 Cyber Monday</a>
-      <a class="btn btn-primary cm-after" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener" data-goatcounter-click="mobile-top-cta-297">Buy now - $297</a>
+      <p class="mobile-cta-kicker">One Intelligence Brief — $297 per brief.</p>
+      <a class="btn btn-primary" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener" data-goatcounter-click="mobile-top-cta-297">Buy now - $297</a>
       <a class="mobile-cta-secondary" href="#samples" data-goatcounter-click="mobile-top-cta-sample">Read a sample</a>
     </div>
   </div>
@@ -1220,17 +1182,11 @@
           <h1 class="hero-q">Choosing an AI agent platform?</h1>
           <p class="hero-sub">Get a source-linked answer in 48 hours — before you commit budget.</p>
           <p class="lede hero-who">Built for VC and PE diligence analysts, corporate strategy and innovation teams, IT leaders writing buy-or-build memos, and consultants advising clients. Send one question; get a fixed-scope 5–8 page PDF with every claim linked to its source, within 48 hours after payment is confirmed.</p>
-          <div class="cm-promo cm-only" id="cyber-monday" role="region" aria-label="Cyber Monday offer">
-            <p class="cm-promo-title">Cyber Monday: one Intelligence Brief for $100, ends Friday, Dec 4, 11:59 PM CT</p>
-            <p class="cm-promo-sub">One source-linked 5–8 page PDF on the topic you pick, delivered within 48 hours after payment is confirmed. <span class="cm-countdown" id="cm-countdown" aria-live="polite"></span></p>
-          </div>
           <div class="hero-actions">
-            <a class="btn btn-primary cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Buy now - $100 Cyber Monday</a>
-            <a class="btn btn-primary cm-after" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
+            <a class="btn btn-primary" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
             <a class="btn btn-ghost btn-soft" href="#request">Send us your question — we'll tell you if we can answer it</a>
           </div>
-          <p class="hero-price cm-only">Cyber Monday: $100 through Friday, Dec 4, 11:59 PM CT.</p>
-          <p class="hero-price cm-after">$297 per brief.</p>
+          <p class="hero-price">$297 per brief.</p>
           <p class="hero-links"><a class="text-link" href="scorecards/brief.html">Not sure you're ready? Take the 2-minute scorecard →</a></p>
         </div>
         <figure class="hero-proof">
@@ -1419,8 +1375,7 @@
       </div>
       <aside class="sample-price" aria-label="Brief pricing">
         <h3>Custom research brief</h3>
-        <p class="cm-only">Cyber Monday: $100 through Friday, Dec 4, 11:59 PM CT.</p>
-        <p class="cm-after">$297 per brief.</p>
+        <p>$297 per brief.</p>
         <p>One focused question, a 5–8-page PDF delivered within 48 hours after payment is confirmed. Delivery-clock details and service terms require confirmation before an order is accepted. No remaining-slot count is represented here.</p>
       </aside>
     </section>
@@ -1588,21 +1543,18 @@
             <textarea id="message" name="message" rows="4" placeholder="Any specific constraints, use case, or details..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Submit request</button>
-          <p class="form-note cm-only">Cyber Monday: $100 through Friday, Dec 4, 11:59 PM CT.</p>
-          <p class="form-note cm-after">$297 per brief.</p>
+          <p class="form-note">$297 per brief.</p>
           <p class="form-note">Or email directly: <a href="mailto:aicellreport@projectcrewai.io">aicellreport@projectcrewai.io</a> · <a href="tel:+12568040061">(256) 804-0061</a></p>
         </form>
         <aside class="buy-card">
           <p class="eyebrow">One-time purchase</p>
           <h2>Buy a brief</h2>
-          <p class="cm-only">Cyber Monday: $100 through Friday, Dec 4, 11:59 PM CT.</p>
-          <p class="cm-after">$297 per brief.</p>
+          <p>$297 per brief.</p>
           <div class="stack">
-            <a class="btn btn-primary cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener">Buy now - $100 Cyber Monday</a>
-            <a class="btn btn-primary cm-after" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
-            <a class="btn btn-ghost cm-after" href="https://www.paypal.com/paypalme/buttasbest/297" target="_blank" rel="noopener">PayPal — $297 standard</a>
+            <a class="btn btn-primary" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener">Buy now - $297</a>
+            <a class="btn btn-ghost" href="https://www.paypal.com/paypalme/buttasbest/297" target="_blank" rel="noopener">PayPal — $297 standard</a>
           </div>
-          <p class="form-note cm-after">The PayPal link is pre-filled at the $297 standard price. Card checkout uses the $297 standard price. Delivery-clock details and service terms require confirmation before an order is accepted.</p>
+          <p class="form-note">The PayPal link is pre-filled at the $297 standard price. Card checkout uses the $297 standard price. Delivery-clock details and service terms require confirmation before an order is accepted.</p>
           <p class="form-note">Email <a class="mail" href="mailto:aicellreport@projectcrewai.io">aicellreport@projectcrewai.io</a> · <a href="tel:+12568040061">(256) 804-0061</a></p>
         </aside>
       </div>
@@ -1654,8 +1606,7 @@
   </div>
 </main>
 <div class="mobile-cta-bar" role="region" aria-label="Buy an Intelligence Brief">
-  <a class="btn btn-primary cm-only" href="https://buy.stripe.com/fZu7sL9HCbRvbtp2U44Ja03" target="_blank" rel="noopener" data-goatcounter-click="mobile-sticky-cta-100">Buy now - $100 Cyber Monday</a>
-  <a class="btn btn-primary cm-after" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener" data-goatcounter-click="mobile-sticky-cta-297">Buy now - $297</a>
+  <a class="btn btn-primary" href="https://buy.stripe.com/6oUfZhbPK7Bf40X8eo4Ja00" target="_blank" rel="noopener" data-goatcounter-click="mobile-sticky-cta-297">Buy now - $297</a>
 </div>
 <noscript><style>.intro{display:none !important}</style></noscript>
 <script>
@@ -1815,7 +1766,7 @@
       "",
       message,
       "",
-      "Pricing: Cyber Monday $100 through Friday, Dec 4, 2026, 11:59 PM CT, then $297 per brief."
+      "Pricing: $297 per brief."
     ].join("\n");
     function openMailto() {
       window.location.href = "mailto:aicellreport@projectcrewai.io?subject="
@@ -1902,6 +1853,5 @@
   });
 })();
 </script>
-<script>(function(){var end=Date.parse("2026-12-04T23:59:00-06:00"),d=document.documentElement,c=document.getElementById("cm-countdown"),t;function tick(){var ms=end-Date.now();if(ms<=0){d.classList.add("cm-ended");var b=document.getElementById("cyber-monday");if(b)b.remove();document.querySelectorAll(".cm-only").forEach(function(e){e.remove();});clearInterval(t);return;}var h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),s=Math.floor(ms%60000/1000);if(c)c.textContent="Ends in "+h+"h "+(m<10?"0":"")+m+"m "+(s<10?"0":"")+s+"s.";}tick();t=setInterval(tick,1000);})();</script>
 </body>
 </html>
